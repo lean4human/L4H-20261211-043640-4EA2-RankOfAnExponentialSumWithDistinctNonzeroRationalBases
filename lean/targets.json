@@ -24,6 +24,30 @@
           "value": "它把指数和的幂的秩计算化为统计系数非零的相异底的个数，文中所有秩公式都用到它。\n\n上界来自对所有底取“变量减该底”再相乘所得的多项式零化该序列。下界方面，若存在阶数小于底的个数的尾部递推，则以这些底为公比的几何序列的尾部之间有线性关系；由 Vandermonde 行列式非零推出指数和的所有系数为零，矛盾。该论证对复系数同样成立。"
         }
       },
+      "review": {
+        "boundary_cases": "$h=0$ is included: then $t\\equiv0$ and the rank is $0$. $n=0$ is included in the exponential formula.",
+        "correspondence": {
+          "conclusion": "$\\operatorname{rank}t=h$. Moreover, every eventually valid linear recurrence for $t$ with complex coefficients (and nonzero constant coefficient, as in the rank definition) has order at least $h$.",
+          "correspondence": "Distinct nonzero rational bases are `Function.Injective v`, `v i ≠ 0`. Nonzero coefficients are `a i ≠ 0`. Integer-valuedness is t : ℕ → ℤ with `(t n : ℚ) = ∑ a i * v i ^ n` for every n ≥ 0. The conclusion `seqRank t = h` is exactly 'rank t = h' under the source's definition. The complex clause gives the lower bound h ≤ d for every tail-valid complex recurrence of the same shape. The boundary h = 0 is handled correctly: t ≡ 0 and the rank is 0. The hypotheses are satisfiable, for example by s_p with bases 2, 4, 8.",
+          "definitions": "$\\operatorname{rank}$ is defined as in c1: the least order $d$ of an eventually valid recurrence $t(n+d)=\\sum_{i<d}c_it(n+i)$ with rational $c_i$ and $c_0\\ne0$. Order 0 means $t$ is eventually zero. A complex-coefficient recurrence has the same shape with $c_i\\in\\mathbb C$.",
+          "hypotheses": "The $v_i$ are pairwise distinct and nonzero. The $a_i$ are nonzero. $t$ is integer-valued and equals $\\sum_i a_iv_i^n$ for all $n\\ge0$.",
+          "reviewer": "site-review-UL4HtB4RLSJtyaMX9zAvGSfm1FBvaBop0wlS1DBmdr4",
+          "scope": "Original curated target direct-adf56487ac880f80946c6db1 / written-result only. Source classification and authors retained. No formal proof or new authorship is asserted.",
+          "source_statement": "The rank of $t:\\mathbb N\\to\\mathbb Z$ is the least $d$ such that $t(n+d)=c_{d-1}t(n+d-1)+\\cdots+c_0t(n)$ for all large $n$, with $c_i\\in\\mathbb Q$ and $c_0\\ne0$ (rank $0$ means eventually zero). Let $v_1,\\dots,v_h$ be distinct nonzero rationals and $a_1,\\dots,a_h$ nonzero rationals, and let $t:\\mathbb N\\to\\mathbb Z$ be integer-valued with $t(n)=\\sum_{i=1}^h a_iv_i^n$ for all $n\\ge0$. Then $\\operatorname{rank}t=h$. Moreover, every recurrence of the same shape with complex coefficients $c_i$ (with $c_0\\ne0$ when the order is positive), valid for all $n\\ge N$, has order at least $h$."
+        },
+        "dependencies": "Annihilation by $\\prod(T-v_i)$ and nonvanishing of the Vandermonde determinant. The source notes this is the distinct-root case of [RSB, Theorems 2.1–2.2].",
+        "domains": "$h\\in\\mathbb N$, $v_i,a_i\\in\\mathbb Q$ for $1\\le i\\le h$, $t:\\mathbb N\\to\\mathbb Z$. For the complex part: $d\\in\\mathbb N$, $c_i\\in\\mathbb C$, $N\\in\\mathbb N$.",
+        "evidence": {
+          "audit_sha256": "3c70ae0b2f92ef4e395d92fc1079e73edec3c03ed733e0d4ea89feb91850997f",
+          "owner_pull_request": 1,
+          "proposal_sha256": "27acb5bd815062f48ff331bfb1f5da9960aed3f672bed54673e8a1287573fd47"
+        },
+        "nonvacuity": "In the source, $s_p$ has bases $2,4,8$ and coefficients $-1,-1,p$, giving rank 3. The bases $2^{M+j}$ in the expansion of $s_p^M$ are another instance.",
+        "preparer": "site-publication-72f1fc30d28032473d4310a0a5f138e72e51ce26",
+        "reviewer": "site-review-UL4HtB4RLSJtyaMX9zAvGSfm1FBvaBop0wlS1DBmdr4",
+        "source_sha256": "1794c334a264d9eaffa26e760000114544eb55e35506976773829ead6ae8398e",
+        "target_digest": "abdd4d2ef9ac17597a132287189c304b34ade786c3d5b63f99553a0f0aa62d65"
+      },
       "source": {
         "authors": [
           "Haobo Ma",
@@ -35,7 +59,7 @@
         "revision": "72f1fc30d28032473d4310a0a5f138e72e51ce26",
         "sha256": "1794c334a264d9eaffa26e760000114544eb55e35506976773829ead6ae8398e"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "abdd4d2ef9ac17597a132287189c304b34ade786c3d5b63f99553a0f0aa62d65"
     }
   }
