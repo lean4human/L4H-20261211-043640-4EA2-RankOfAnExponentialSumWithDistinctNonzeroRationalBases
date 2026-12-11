@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-043640-4EA2-RankOfAnExponentialSumWithDistinctNonzeroRationalBases",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "The rank of $t:\\mathbb N\\to\\mathbb Z$ is the least $d$ such that $t(n+d)=c_{d-1}t(n+d-1)+\\cdots+c_0t(n)$ for all large $n$, with $c_i\\in\\mathbb Q$ and $c_0\\ne0$ (rank $0$ means eventually zero). Let $v_1,\\dots,v_h$ be distinct nonzero rationals and $a_1,\\dots,a_h$ nonzero rationals, and let $t:\\mathbb N\\to\\mathbb Z$ be integer-valued with $t(n)=\\sum_{i=1}^h a_iv_i^n$ for all $n\\ge0$. Then $\\operatorname{rank}t=h$. Moreover, every recurrence of the same shape with complex coefficients $c_i$ (with $c_0\\ne0$ when the order is positive), valid for all $n\\ge N$, has order at least $h$.",
+          "title": "Rank of an exponential sum with distinct nonzero rational bases",
+          "value": "It turns rank computations for powers of exponential sums into counting distinct bases with nonzero coefficients, and every rank formula in the note uses it.\n\nThe upper bound holds because the product, over all the bases, of the variable minus that base annihilates the sequence. For the lower bound, a tail-valid recurrence of order smaller than the number of bases would give a linear relation among the tails of the geometric sequences with these bases; nonvanishing of the Vandermonde determinant then forces all coefficients of the exponential sum to vanish, a contradiction. The argument works verbatim with complex coefficients."
+        },
+        "zh": {
+          "statement": "序列 $t:\\mathbb N\\to\\mathbb Z$ 的秩是最小的 $d$，使得对所有充分大的 $n$ 有 $t(n+d)=c_{d-1}t(n+d-1)+\\cdots+c_0t(n)$，其中 $c_i\\in\\mathbb Q$，$c_0\\ne0$（秩为 $0$ 表示最终为零）。设 $v_1,\\dots,v_h$ 为互异的非零有理数，$a_1,\\dots,a_h$ 为非零有理数，$t:\\mathbb N\\to\\mathbb Z$ 取整数值且对所有 $n\\ge0$ 有 $t(n)=\\sum_{i=1}^h a_iv_i^n$。则 $\\operatorname{rank}t=h$。此外，任何同形的复系数递推（系数 $c_i$，阶数为正时 $c_0\\ne0$），只要对所有 $n\\ge N$ 成立，其阶数至少为 $h$。",
+          "title": "相异非零有理底的指数和的秩",
+          "value": "它把指数和的幂的秩计算化为统计系数非零的相异底的个数，文中所有秩公式都用到它。\n\n上界来自对所有底取“变量减该底”再相乘所得的多项式零化该序列。下界方面，若存在阶数小于底的个数的尾部递推，则以这些底为公比的几何序列的尾部之间有线性关系；由 Vandermonde 行列式非零推出指数和的所有系数为零，矛盾。该论证对复系数同样成立。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Haobo Ma",
+          "Wenlin Zhang"
+        ],
+        "locator": "Manuscript lines 84–87",
+        "path": "README.md",
+        "prior_credit": "Written out by Haobo Ma and Wenlin Zhang with a tail argument; the paper says it is the distinct-root case of Rowland-Sistos Barrón, Theorems 2.1-2.2.",
+        "revision": "72f1fc30d28032473d4310a0a5f138e72e51ce26",
+        "sha256": "1794c334a264d9eaffa26e760000114544eb55e35506976773829ead6ae8398e"
+      },
+      "state": "preparing",
+      "target_digest": "abdd4d2ef9ac17597a132287189c304b34ade786c3d5b63f99553a0f0aa62d65"
+    }
+  }
 }
